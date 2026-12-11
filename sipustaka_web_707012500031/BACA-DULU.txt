@@ -1,0 +1,13 @@
+CARA MENJALANKAN WEB SiPustaka (React)
+======================================
+1. Pastikan API NestJS SUDAH jalan dulu (lihat BACA-DULU.txt di folder API).
+2. Klik dua kali  jalankan.bat   (Mac/Linux: ./jalankan.sh)
+   - Pertama kali akan memasang paket (1-3 menit).
+3. Buka browser:  http://localhost:5173
+
+LOGIN SIAP PAKAI (password sama semua: password123)
+  budi@mail.com
+  sari@mail.com
+
+Alamat API diatur di file .env (VITE_API_URL).
+Setelah mengubah .env, jalankan ulang (tutup jendela lalu klik jalankan.bat lagi).
